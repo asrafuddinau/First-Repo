@@ -19,7 +19,7 @@ faq:[
 ['What does an SEO consultant do?','An SEO consultant examines search visibility, technical health, page relevance and the journey from discovery to conversion. The outcome should be a prioritized plan with clear ownership and measurement, not simply a list of keywords.'],
 ['How long does SEO take to work?','Timing depends on the starting point, competition, implementation and demand. Technical fixes may be validated quickly, whereas improvements in organic visibility can take longer. Agree on milestones rather than a guaranteed ranking date.'],
 ['Can SEO help my business appear in AI answers?','Helpful, distinctive and discoverable content can support eligibility for search experiences that use AI. No consultant can promise a citation or placement. The site must first meet indexing and other applicable requirements.'],
-['Do you provide SEO audits for international businesses?','We can discuss an audit for US, UK or Bangladesh audiences, with market-specific search intent, page architecture and measurement requirements. The scope is based on your actual website and business model.']
+['Do you provide SEO audits for international businesses?','We can discuss an audit for US, UK, European, Australian or New Zealand audiences, with market-specific search intent, page architecture and measurement requirements. The scope is based on your actual website and business model.']
 ], guide:'seo-audit-roadmap'
 },
 'google-ads': {

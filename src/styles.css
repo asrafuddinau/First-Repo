@@ -91,3 +91,9 @@
 /* Interior pages only: editorial Z-pattern and unique topic illustrations. */
 .narrative-section{padding:54px 0}.narrative-row{display:grid;grid-template-columns:1fr 1.13fr;gap:clamp(25px,5vw,66px);align-items:center}.narrative-reverse .narrative-visual{order:2}.narrative-reverse .narrative-copy{order:1}.narrative-visual{border-radius:18px;overflow:hidden;box-shadow:0 12px 34px #10254213;border:1px solid #e1e7ee}.narrative-visual img{display:block;width:100%;height:auto}.narrative-copy h2{font-size:clamp(1.55rem,2.5vw,2.25rem);line-height:1.2;margin-bottom:15px;letter-spacing:-.025em}.narrative-copy p{font-size:16px;line-height:1.78;color:#425369;margin-bottom:17px}.narrative-copy .textlink{font-size:14px}.source-section{padding:16px 0 30px}
 @media(max-width:750px){.narrative-row{grid-template-columns:1fr;gap:20px}.narrative-reverse .narrative-visual,.narrative-reverse .narrative-copy{order:initial}.narrative-section{padding:32px 0}.narrative-copy p{font-size:15px;line-height:1.7}.narrative-visual{max-width:560px}}
+
+.z-photo img[src$="/teaching.webp"]{object-position:50% 21%}
+.z-photo:has(img[src$="/team-selfie.webp"]){height:auto;aspect-ratio:4/3}
+.narrative-visual img[height="1600"],.narrative-visual img[height="1246"]{aspect-ratio:5/4;object-fit:cover;object-position:center 28%}
+.proof-portrait{max-height:none}
+a:focus-visible,button:focus-visible{outline:3px solid #1575bb;outline-offset:4px}

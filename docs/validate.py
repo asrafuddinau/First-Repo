@@ -16,7 +16,7 @@ class Check(HTMLParser):
   if t=='h1':self.h+=1
   if t=='h2' and self.main:self.h2+=1
   if t=='section' and 'narrative-section' in a.get('class',''):self.narrative_sections+=1
-  if t=='img' and '/images/stories/' in a.get('src',''):self.story_images+=1
+  if t=='img' and 'story-image' in a.get('class','').split():self.story_images+=1
   if t=='a' and 'href' in a:self.links.append(a['href'])
   if t=='img':self.alts.append((a.get('alt'),a.get('src')));self.links.append(a['src'])
   if t=='script' and a.get('type')=='application/ld+json':self.schema=True
@@ -33,11 +33,13 @@ routes=json.loads(Path('docs/routes.json').read_text())
 for route in routes:
  p=route['path'];f=root/p.strip('/')/'index.html';c=Check();c.feed(f.read_text());counts[p]=len(re.findall(r"\b[\w]+(?:[’'-][\w]+)*\b",' '.join(c.words)))
  total_counts[p]=len(re.findall(r"\b[\w]+(?:[’'-][\w]+)*\b",' '.join(c.bodywords)))
+ if re.search('dhaka|bangladesh',f.read_text(),re.I):errors.append((p,'location copy'))
+ if any(not (root/src.lstrip('/')).is_file() for _,src in c.alts):errors.append((p,'missing asset'))
  if c.h!=1 or not c.json:errors.append((p,'structure'))
  if p!='/' and (c.h2<3 or c.narrative_sections<3 or c.story_images!=c.narrative_sections or not 300<=counts[p]<=400):errors.append((p,'narrative structure',counts[p],c.h2,c.narrative_sections,c.story_images))
  if route['meta'] in titles:errors.append((p,'duplicate title'))
  titles.add(route['meta'])
- if not any(x.get('@type')=='LocalBusiness' for graph in c.json for x in graph.get('@graph',[])):errors.append((p,'local business schema'))
+ if not any(x.get('@type')=='Organization' for graph in c.json for x in graph.get('@graph',[])):errors.append((p,'organization schema'))
  if any(not alt or not src.endswith('.webp') for alt,src in c.alts):errors.append((p,'image'))
  for x in c.links:
   u=urlsplit(x)

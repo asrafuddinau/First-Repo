@@ -17,6 +17,8 @@ export const industries=[
 ['edtech','EdTech marketing','Connect course discovery, audience needs and enrolment journeys.','Course and content visibility|Lead generation planning|Enrolment measurement','seo|paid-social|ga4-analytics','beskilled']
 ];
 export const photos={
+'team-selfie':[1600,1200,'Asraf Uddin with the marketing team gathered around their office desks'],
+'teaching':[1200,1600,'Asraf Uddin speaking into a microphone during a digital marketing workshop'],
 'restaurant-pizza':[1000,750,'Team gathering around shared pizza at an office event'],
 'navigator-team-3':[1000,750,'Navigator Tourism office team at their workstations'],
 'navigator-event-3':[562,750,'Navigator Tourism team members preparing an exhibition stand'],
@@ -30,7 +32,7 @@ export const photos={
 'amber-team':[1000,563,'Amber Software Solutions team group photograph'],
 'logo':[421,194,'Asraf Uddin Digital Marketer official logo'],
 'favicon':[239,239,'Asraf Uddin brand icon'],
-'asraf-uddin':[433,577,'Asraf Uddin, digital marketing consultant in Bangladesh'],
+'asraf-uddin':[433,577,'Asraf Uddin, digital marketing consultant'],
 'asraf-marketing-work':[600,800,'Asraf Uddin reviewing digital marketing analytics at his workstation'],
 'alpha-commerz':[1000,750,'Alpha Commerz team photograph'],
 'navigator-tourism':[1000,750,'Navigator Tourism team at a university photography exhibition'],

@@ -41,7 +41,14 @@ const linkMap={
 };
 const names={'/portfolio/#seo-projects':'SEO project experience','/portfolio/':'Explore the portfolio','/about/':'About Asraf','/services/':'Explore services','/contact/':'Discuss your project','/resources/':'Marketing guides','/services/seo/':'SEO consulting','/services/google-ads/':'Google Ads consulting','/services/meta-ads/':'Meta Ads consulting','/services/paid-social/':'Paid social strategy','/services/ga4-analytics/':'GA4 & analytics','/services/server-side-tracking/':'Server-side tracking','/services/conversion-optimization/':'Conversion optimization','/services/growth-strategy/':'Growth strategy','/portfolio/google-ads/':'Google Ads evidence','/portfolio/meta-ads/':'Meta Ads evidence','/portfolio/seo/':'SEO evidence','/certifications/':'Professional credentials','/resources/seo-audit-roadmap/':'SEO audit roadmap','/resources/paid-media-audit/':'Paid media audit','/resources/measurement-checklist/':'Measurement checklist','/resources/customer-journey-audit/':'Customer journey audit','/industries/restaurants/':'Restaurant marketing','/industries/ecommerce/':'eCommerce marketing','/privacy-policy/':'Privacy policy','/cookie-policy/':'Cookie policy','/editorial-policy/':'Editorial policy'};
 const manifests=Array.from({length:4},(_,i)=>JSON.parse(readFileSync('src/story-visuals-'+i+'.json','utf8')));
-export function emitStoryVisuals(out){mkdirSync(out+'/images/stories',{recursive:true});for(const data of manifests)for(const [file,b64] of Object.entries(data))writeFileSync(out+'/images/stories/'+file,Buffer.from(b64,'base64'));}
+const gallery={
+ 'markets-1':['team-gathering','Colleagues gathering outdoors for a team event',1000,472],
+ 'about-1':['exhibition','Asraf Uddin at a university photography exhibition',1258,1246],
+ 'certifications-3':['iba-workshop','Asraf and fellow project management participants at IBA',1600,900],
+ 'industries-edtech-1':['classroom','Asraf Uddin beside a classroom board displaying project plans',1200,1600],
+ 'resources-3':['speaking','Asraf presenting a workshop with a microphone and projector',1200,1600]
+};
+export function emitStoryVisuals(out){mkdirSync(out+'/images/stories',{recursive:true});for(const data of manifests)for(const [file,b64] of Object.entries(data))if(!gallery[file.replace(/\.webp$/,'')])writeFileSync(out+'/images/stories/'+file,Buffer.from(b64,'base64'));}
 export function narrative(path,body){
  if(path==='/')return body;
  const content=stories[path];if(!content)throw Error('No narrative for '+path);
@@ -66,8 +73,10 @@ export function narrative(path,body){
  const hero=isPolicy?first.replace(/<p>[\s\S]*?<\/p>/g,'').replace('</h1>','</h1><p>About this public portfolio preview and its use.</p>'):first;
  const story=content.map(({heading,steps,paragraph},i)=>{
    const href=linkMap[path]?.[i];const label=names[href]||'Explore further';
-   const img='/images/stories/'+escPath(path)+'-'+(i+1)+'.webp';
-   return `<section class="section narrative-section ${i%2?'narrative-reverse soft':''}"><div class="wrap narrative-row"><div class="narrative-visual"><img src="${img}" width="560" height="250" loading="lazy" decoding="async" alt="${esc(heading+': '+steps.join(' → '))}"></div><div class="narrative-copy"><h2>${esc(heading)}</h2><p>${esc(paragraph)}</p>${href?`<a class="textlink" href="${href}">${esc(label)} <span aria-hidden="true">→</span></a>`:''}</div></div></section>`;
+   const key=escPath(path)+'-'+(i+1);
+   const [file,alt,w,h]=gallery[key]||['stories/'+key,heading+': '+steps.join(' → '),560,250];
+   const img='/images/'+file+'.webp';
+   return `<section class="section narrative-section ${i%2?'narrative-reverse soft':''}"><div class="wrap narrative-row"><div class="narrative-visual"><img class="story-image" src="${img}" width="${w}" height="${h}" loading="lazy" decoding="async" alt="${esc(alt)}"></div><div class="narrative-copy"><h2>${esc(heading)}</h2><p>${esc(paragraph)}</p>${href?`<a class="textlink" href="${href}">${esc(label)} <span aria-hidden="true">→</span></a>`:''}</div></div></section>`;
  }).join('');
  return hero+story+extras.join('');
 }

@@ -1,0 +1,10 @@
+{
+  "name": "asraf-portfolio",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

@@ -92,7 +92,22 @@
   {
     "path": "/portfolio/",
     "meta": "Digital Marketing Portfolio | Asraf Uddin",
-    "description": "Explore Asraf Uddin’s professional experience across marketing leadership, travel, commerce and learning, based in Dhaka, Bangladesh."
+    "description": "Explore Asraf Uddin’s digital marketing project experience, anonymous Google Ads, Meta Ads and organic search performance evidence."
+  },
+  {
+    "path": "/portfolio/google-ads/",
+    "meta": "Google Ads Portfolio Evidence | Asraf Uddin",
+    "description": "Anonymized Google Ads dashboard evidence showing 173K clicks, 17.7M impressions, reporting period and average cost per click."
+  },
+  {
+    "path": "/portfolio/meta-ads/",
+    "meta": "Meta Ads Portfolio Evidence | Asraf Uddin",
+    "description": "Anonymized Meta Ads performance report showing 51.17 million impressions and reported spend from December 2024 to December 2026."
+  },
+  {
+    "path": "/portfolio/seo/",
+    "meta": "SEO Portfolio Evidence | Asraf Uddin",
+    "description": "Eight anonymized Search Console performance reports with clicks, impressions, CTR, average position and reporting-period context."
   },
   {
     "path": "/certifications/",

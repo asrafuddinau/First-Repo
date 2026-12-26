@@ -7,47 +7,72 @@
   {
     "path": "/services/",
     "meta": "Digital Marketing Services | Asraf Uddin",
-    "description": "Explore SEO, Google Ads, Meta Ads, paid social, tracking, GA4, CRO and digital growth consulting from Asraf Uddin."
+    "description": "Explore SEO, Google Ads, Meta Ads, tracking, GA4, CRO and digital growth consulting from Asraf Uddin."
   },
   {
     "path": "/services/seo/",
-    "meta": "SEO consulting | Asraf Uddin",
-    "description": "Build organic visibility around the searches that matter to your business."
+    "meta": "SEO Consultant | Organic Growth | Asraf Uddin",
+    "description": "Work with Asraf Uddin on technical SEO, search intent, content clusters and measurable organic growth for your business."
   },
   {
     "path": "/services/google-ads/",
-    "meta": "Google Ads management | Asraf Uddin",
-    "description": "Connect high-intent searches with relevant landing pages and measurable conversions."
+    "meta": "Google Ads Consultant & PPC Management | Asraf Uddin",
+    "description": "Plan, audit and improve Google Ads campaigns with Asraf Uddin. Focus on qualified leads, conversion tracking and sustainable acquisition."
   },
   {
     "path": "/services/meta-ads/",
-    "meta": "Meta Ads management | Asraf Uddin",
-    "description": "Design campaigns around audience, creative, conversion signals and commercial goals."
+    "meta": "Meta Ads Consultant | Facebook Ads | Asraf Uddin",
+    "description": "Build a purposeful Meta Ads strategy with Asraf Uddin, Meta Certified Media Buying Professional. Plan creative tests and conversion measurement."
   },
   {
     "path": "/services/paid-social/",
-    "meta": "Paid social strategy | Asraf Uddin",
-    "description": "Build a paid social plan that connects creative ideas to measurable outcomes."
+    "meta": "Paid Social Media Consultant | Asraf Uddin",
+    "description": "Plan paid social advertising with channel selection, creative testing, audience research and consistent measurement led by Asraf Uddin."
   },
   {
     "path": "/services/server-side-tracking/",
-    "meta": "Server-side tracking | Asraf Uddin",
-    "description": "Improve the quality of conversion signals with a privacy-aware tracking architecture."
+    "meta": "Server-Side Tracking & GTM Consultant | Asraf Uddin",
+    "description": "Plan consent-aware server-side tracking, GTM, Meta Conversions API, event deduplication and conversion validation with Asraf Uddin."
   },
   {
     "path": "/services/ga4-analytics/",
-    "meta": "GA4 & analytics | Asraf Uddin",
-    "description": "Turn analytics into a clear view of acquisition, engagement and business outcomes."
+    "meta": "GA4 & Marketing Analytics Consultant | Asraf Uddin",
+    "description": "Get a GA4 measurement plan, event audit, attribution review and decision-focused reporting with Asraf Uddin."
   },
   {
     "path": "/services/conversion-optimization/",
-    "meta": "Conversion rate optimization | Asraf Uddin",
-    "description": "Identify the friction between a visit and a valuable business action."
+    "meta": "Conversion Rate Optimization Consultant | Asraf Uddin",
+    "description": "Improve website journeys with CRO audits, landing page reviews, funnel analysis and evidence-led testing from Asraf Uddin."
   },
   {
     "path": "/services/growth-strategy/",
-    "meta": "Digital growth strategy | Asraf Uddin",
-    "description": "Bring acquisition, measurement and business priorities into one coordinated plan."
+    "meta": "Digital Growth Strategy Consultant | Asraf Uddin",
+    "description": "Connect SEO, paid media, analytics and conversion strategy with a practical growth roadmap and measurable marketing priorities."
+  },
+  {
+    "path": "/resources/",
+    "meta": "Digital Marketing Guides | Asraf Uddin",
+    "description": "Practical guides to SEO audits, paid media, marketing measurement and conversion optimization."
+  },
+  {
+    "path": "/resources/seo-audit-roadmap/",
+    "meta": "How to prioritize an SEO audit | Asraf Uddin",
+    "description": "A practical SEO audit roadmap: decide which crawl, content and conversion issues deserve your attention first."
+  },
+  {
+    "path": "/resources/paid-media-audit/",
+    "meta": "A practical paid media audit checklist | Asraf Uddin",
+    "description": "Review paid campaign goals, targeting, creative, conversion signals and budget decisions with this paid media audit checklist."
+  },
+  {
+    "path": "/resources/measurement-checklist/",
+    "meta": "A marketing measurement plan checklist | Asraf Uddin",
+    "description": "Plan events, consent, reporting definitions and validation before connecting your marketing analytics and conversion tracking."
+  },
+  {
+    "path": "/resources/customer-journey-audit/",
+    "meta": "Customer Journey Audit | Asraf Uddin",
+    "description": "A practical customer journey audit for diagnosing landing page friction, channel alignment and meaningful conversion actions."
   },
   {
     "path": "/industries/",
@@ -56,22 +81,22 @@
   },
   {
     "path": "/industries/restaurants/",
-    "meta": "Restaurant marketing | Asraf Uddin",
+    "meta": "Restaurant marketing Consultant | Asraf Uddin",
     "description": "Reach local diners and turn discovery into bookings or direct orders."
   },
   {
     "path": "/industries/food-ordering/",
-    "meta": "Food ordering platforms | Asraf Uddin",
+    "meta": "Food ordering platforms Consultant | Asraf Uddin",
     "description": "Connect customer acquisition with repeat ordering and reliable attribution."
   },
   {
     "path": "/industries/ecommerce/",
-    "meta": "eCommerce marketing | Asraf Uddin",
+    "meta": "eCommerce marketing Consultant | Asraf Uddin",
     "description": "Support product discovery, shopping journeys and efficient customer acquisition."
   },
   {
     "path": "/industries/travel/",
-    "meta": "Travel & tourism marketing | Asraf Uddin",
+    "meta": "Travel & tourism marketing Consultant | Asraf Uddin",
     "description": "Make information-rich travel searches easier to turn into qualified enquiries."
   },
   {

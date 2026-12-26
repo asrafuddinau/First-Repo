@@ -1,58 +1,108 @@
 [
   {
     "path": "/",
-    "meta": "Asraf Uddin | Digital Marketing Consultant",
-    "description": "Asraf Uddin helps businesses connect SEO, Google Ads, Meta Ads and analytics with practical growth strategies. Based in Dhaka, working internationally."
+    "meta": "Digital Marketing Expert in Bangladesh | Asraf Uddin",
+    "description": "Asraf Uddin, Dhaka-based digital marketing expert with 12+ years of experience in SEO, Google Ads, Meta Ads, social media and tracking."
   },
   {
     "path": "/services/",
-    "meta": "Digital Marketing Services | Asraf Uddin",
-    "description": "Explore SEO, Google Ads, Meta Ads, tracking, GA4, CRO and digital growth consulting from Asraf Uddin."
+    "meta": "Digital Marketing Services in Dhaka | Asraf Uddin",
+    "description": "Explore SEO, Google Ads, Meta Ads, social media marketing, GA4, CRO and server-side tracking consulting in Dhaka, Bangladesh."
   },
   {
     "path": "/services/seo/",
-    "meta": "SEO Consultant | Organic Growth | Asraf Uddin",
-    "description": "Work with Asraf Uddin on technical SEO, search intent, content clusters and measurable organic growth for your business."
+    "meta": "SEO Consultant in Bangladesh | Asraf Uddin",
+    "description": "Improve search visibility with technical SEO, local SEO and semantic content strategy from Asraf Uddin, a Dhaka-based SEO consultant."
   },
   {
     "path": "/services/google-ads/",
-    "meta": "Google Ads Consultant & PPC Management | Asraf Uddin",
-    "description": "Plan, audit and improve Google Ads campaigns with Asraf Uddin. Focus on qualified leads, conversion tracking and sustainable acquisition."
+    "meta": "Google Ads Expert in Bangladesh | Asraf Uddin",
+    "description": "Google Ads and PPC consulting in Dhaka, Bangladesh: campaign audits, keyword strategy, conversion tracking and qualified lead generation."
   },
   {
     "path": "/services/meta-ads/",
-    "meta": "Meta Ads Consultant | Facebook Ads | Asraf Uddin",
-    "description": "Build a purposeful Meta Ads strategy with Asraf Uddin, Meta Certified Media Buying Professional. Plan creative tests and conversion measurement."
+    "meta": "Meta Ads Expert in Bangladesh | Asraf Uddin",
+    "description": "Meta Ads consulting by Asraf Uddin in Dhaka, Bangladesh, certified in Media Planning and Media Buying. Creative testing, targeting and measurement."
   },
   {
     "path": "/services/paid-social/",
-    "meta": "Paid Social Media Consultant | Asraf Uddin",
-    "description": "Plan paid social advertising with channel selection, creative testing, audience research and consistent measurement led by Asraf Uddin."
+    "meta": "Social Media Marketing Expert | Asraf Uddin",
+    "description": "Social media marketing and paid social strategy in Dhaka, Bangladesh. Audience research, creative planning and measurable campaigns."
   },
   {
     "path": "/services/server-side-tracking/",
-    "meta": "Server-Side Tracking & GTM Consultant | Asraf Uddin",
-    "description": "Plan consent-aware server-side tracking, GTM, Meta Conversions API, event deduplication and conversion validation with Asraf Uddin."
+    "meta": "Server-Side Tracking Expert | Asraf Uddin",
+    "description": "Server-side tracking consulting in Dhaka, Bangladesh. GTM, Meta Conversions API, event validation, deduplication and consent-aware measurement."
   },
   {
     "path": "/services/ga4-analytics/",
-    "meta": "GA4 & Marketing Analytics Consultant | Asraf Uddin",
-    "description": "Get a GA4 measurement plan, event audit, attribution review and decision-focused reporting with Asraf Uddin."
+    "meta": "GA4 Analytics Consultant | Asraf Uddin",
+    "description": "Google Analytics 4 and marketing analytics consulting in Dhaka, Bangladesh. Event audits, attribution and actionable reporting."
   },
   {
     "path": "/services/conversion-optimization/",
-    "meta": "Conversion Rate Optimization Consultant | Asraf Uddin",
-    "description": "Improve website journeys with CRO audits, landing page reviews, funnel analysis and evidence-led testing from Asraf Uddin."
+    "meta": "CRO Consultant in Bangladesh | Asraf Uddin",
+    "description": "Website conversion rate optimization in Dhaka, Bangladesh. Landing page audits, conversion funnel analysis and evidence-led improvement."
   },
   {
     "path": "/services/growth-strategy/",
-    "meta": "Digital Growth Strategy Consultant | Asraf Uddin",
-    "description": "Connect SEO, paid media, analytics and conversion strategy with a practical growth roadmap and measurable marketing priorities."
+    "meta": "Digital Growth Strategist | Asraf Uddin",
+    "description": "An integrated digital growth strategy for Dhaka businesses and international markets. SEO, advertising, analytics and people-focused leadership."
+  },
+  {
+    "path": "/industries/",
+    "meta": "Industry Marketing in Dhaka | Asraf Uddin",
+    "description": "Digital marketing for restaurants, food ordering, eCommerce, travel, real estate and EdTech businesses, based in Dhaka."
+  },
+  {
+    "path": "/industries/restaurants/",
+    "meta": "Restaurant marketing | Asraf Uddin",
+    "description": "Reach local diners and turn discovery into bookings or direct orders. Consulting based in Dhaka, Bangladesh."
+  },
+  {
+    "path": "/industries/food-ordering/",
+    "meta": "Food ordering platforms | Asraf Uddin",
+    "description": "Connect customer acquisition with repeat ordering and reliable attribution. Consulting based in Dhaka, Bangladesh."
+  },
+  {
+    "path": "/industries/ecommerce/",
+    "meta": "eCommerce marketing | Asraf Uddin",
+    "description": "Support product discovery, shopping journeys and efficient customer acquisition. Consulting based in Dhaka, Bangladesh."
+  },
+  {
+    "path": "/industries/travel/",
+    "meta": "Travel & tourism marketing | Asraf Uddin",
+    "description": "Make information-rich travel searches easier to turn into qualified enquiries. Consulting based in Dhaka, Bangladesh."
+  },
+  {
+    "path": "/industries/real-estate/",
+    "meta": "Real estate marketing | Asraf Uddin",
+    "description": "Plan a measurable journey from property discovery to qualified enquiry. Consulting based in Dhaka, Bangladesh."
+  },
+  {
+    "path": "/industries/edtech/",
+    "meta": "EdTech marketing | Asraf Uddin",
+    "description": "Connect course discovery, audience needs and enrolment journeys. Consulting based in Dhaka, Bangladesh."
+  },
+  {
+    "path": "/about/",
+    "meta": "About Asraf Uddin | Digital Marketer in Dhaka",
+    "description": "Meet Asraf Uddin, a Dhaka-based digital marketing expert with 12+ years of experience, Meta certifications and IBA project management training."
+  },
+  {
+    "path": "/portfolio/",
+    "meta": "Digital Marketing Portfolio | Asraf Uddin",
+    "description": "Explore Asraf Uddin’s professional experience across marketing leadership, travel, commerce and learning, based in Dhaka, Bangladesh."
+  },
+  {
+    "path": "/certifications/",
+    "meta": "Meta & Google Certifications | Asraf Uddin",
+    "description": "Asraf Uddin’s Meta Media Planning and Media Buying credentials, Google certifications and IBA Project Management Competencies."
   },
   {
     "path": "/resources/",
     "meta": "Digital Marketing Guides | Asraf Uddin",
-    "description": "Practical guides to SEO audits, paid media, marketing measurement and conversion optimization."
+    "description": "Concise, practical guides to SEO audits, paid media, marketing measurement and conversion optimization."
   },
   {
     "path": "/resources/seo-audit-roadmap/",
@@ -75,88 +125,38 @@
     "description": "A practical customer journey audit for diagnosing landing page friction, channel alignment and meaningful conversion actions."
   },
   {
-    "path": "/industries/",
-    "meta": "Industry Marketing Consulting | Asraf Uddin",
-    "description": "Explore digital marketing strategies for restaurants, food ordering, eCommerce, tourism, real estate and EdTech."
-  },
-  {
-    "path": "/industries/restaurants/",
-    "meta": "Restaurant marketing Consultant | Asraf Uddin",
-    "description": "Reach local diners and turn discovery into bookings or direct orders."
-  },
-  {
-    "path": "/industries/food-ordering/",
-    "meta": "Food ordering platforms Consultant | Asraf Uddin",
-    "description": "Connect customer acquisition with repeat ordering and reliable attribution."
-  },
-  {
-    "path": "/industries/ecommerce/",
-    "meta": "eCommerce marketing Consultant | Asraf Uddin",
-    "description": "Support product discovery, shopping journeys and efficient customer acquisition."
-  },
-  {
-    "path": "/industries/travel/",
-    "meta": "Travel & tourism marketing Consultant | Asraf Uddin",
-    "description": "Make information-rich travel searches easier to turn into qualified enquiries."
-  },
-  {
-    "path": "/industries/real-estate/",
-    "meta": "Real estate marketing | Asraf Uddin",
-    "description": "Plan a measurable journey from property discovery to qualified enquiry."
-  },
-  {
-    "path": "/industries/edtech/",
-    "meta": "EdTech marketing | Asraf Uddin",
-    "description": "Connect course discovery, audience needs and enrolment journeys."
-  },
-  {
-    "path": "/about/",
-    "meta": "About Asraf Uddin | Digital Marketing Consultant",
-    "description": "Meet Asraf Uddin, a Dhaka-based digital marketing consultant with experience in SEO, performance advertising, analytics and team leadership."
-  },
-  {
-    "path": "/portfolio/",
-    "meta": "Portfolio & Experience | Asraf Uddin",
-    "description": "Explore Asraf Uddin’s professional experience across digital marketing, eCommerce, tourism, training and food ordering."
-  },
-  {
-    "path": "/certifications/",
-    "meta": "Certifications & Education | Asraf Uddin",
-    "description": "Explore Asraf Uddin’s Meta media buying certification, Google credentials and project management education."
-  },
-  {
     "path": "/category/blog/",
     "meta": "Digital Marketing Insights | Asraf Uddin",
-    "description": "Read existing articles on SEO, Google Ads, Meta advertising, analytics, search intent and digital marketing strategy."
+    "description": "Read selected articles on SEO, Google Ads, Meta Ads, search intent and digital marketing strategy by Asraf Uddin."
   },
   {
     "path": "/markets/",
-    "meta": "Digital Marketing Markets | Asraf Uddin",
-    "description": "Digital marketing consulting from Bangladesh, with a focus on the USA, UK and Bangladesh markets."
+    "meta": "Digital Marketing in Bangladesh | Asraf Uddin",
+    "description": "Dhaka-based digital marketing consulting serving Bangladesh businesses and international clients in the United States and United Kingdom."
   },
   {
     "path": "/contact/",
-    "meta": "Contact Asraf Uddin | Strategy Call",
-    "description": "Contact Asraf Uddin to discuss SEO, Google Ads, Meta Ads, tracking, analytics or a digital marketing strategy for your business."
+    "meta": "Contact Digital Marketer in Dhaka | Asraf Uddin",
+    "description": "Contact Asraf Uddin in Dhaka, Bangladesh to discuss SEO, Google Ads, Meta Ads, social media marketing or a digital growth strategy."
   },
   {
     "path": "/privacy-policy/",
     "meta": "Privacy policy | Asraf Uddin",
-    "description": "Privacy information for the Asraf Uddin portfolio preview."
+    "description": "Privacy information for Asraf Uddin portfolio review website."
   },
   {
     "path": "/cookie-policy/",
     "meta": "Cookie policy | Asraf Uddin",
-    "description": "Cookie information for the Asraf Uddin portfolio preview."
+    "description": "Cookie information for Asraf Uddin portfolio review website."
   },
   {
     "path": "/terms/",
     "meta": "Terms of use | Asraf Uddin",
-    "description": "Terms information for the Asraf Uddin portfolio preview."
+    "description": "Terms information for Asraf Uddin portfolio review website."
   },
   {
     "path": "/editorial-policy/",
     "meta": "Editorial policy | Asraf Uddin",
-    "description": "Editorial principles for Asraf Uddin’s digital marketing website."
+    "description": "Editorial principles for Asraf Uddin’s website."
   }
 ]

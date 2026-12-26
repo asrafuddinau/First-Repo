@@ -1,4 +1,5 @@
 # Editorial and design upgrade — 27 December 2026
+Historical V2 record: superseded by docs/v3-design-and-local-seo.md and updated content-audit.json.
 Review preview (noindex). Original asrafuddin.com remains unchanged. All copy is review draft and must be checked by Asraf Uddin/human editor before production. Business scenarios are illustrative, not claimed client results.
 
 ## Priority targeting
